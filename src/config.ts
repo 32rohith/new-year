@@ -86,7 +86,7 @@ export const CONFIG: SiteConfig = {
   letterSalutation: 'Dearest {recipient},',
   letterParagraphs: [
     'Funny how a year can wait until the last couple of months to surprise you. Somewhere between evening check-ins, half-asleep replies, and talks that ran way past bedtime, checking in with you quietly became my favorite pause in the day.',
-    "What I like most is how effortlessly real you are—no filter, no pretending, enakkum adhu dhn romba pidichirukku. You probably don't even realize how much lighter a normal day feels just because you texted.",
+    "What I like most is how effortlessly real you are—no filter, no pretending. You probably don't even realize how much lighter a normal day feels just because you texted.",
     "Going into 2027, I don't want to rush anything or drop some heavy speech. I just hope the year goes easier on you, brings better days than 2026 did, and trades a few more screens for real time side by side.",
   ],
   letterSignatureLead: 'Here for what comes next,',
